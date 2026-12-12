@@ -1,6 +1,6 @@
 # Strong Hamilton cycle game computer checks
 
-all the code for the computer-assisted steps of the paper "Solution to the strong Hamilton cycle game"
+all the code for the computer-assisted steps
 
 ## Contents
 
